@@ -1,0 +1,3122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngọc Mữ Làm Marketing — Portfolio 2026 | Huyền Ngọc</title>
+  <meta name="description" content="Portfolio 2026 của Huyền Ngọc (Ngọc Mữ Làm Marketing) — Performance Marketer &amp; Content Creator với 3 năm kinh nghiệm B2B, F&amp;B và Thời trang." />
+  <style>
+    /* =========================================
+       DESIGN SYSTEM: VINTAGE SCRAPBOOK
+       Warm Cream Watercolor + Dusty Blush Pink + Dark Chocolate Brown
+       ========================================= */
+    :root {
+      --cream: #f5efe6;
+      --cream-deep: #ede4d6;
+      --paper-card: #fbf8f3;
+      --pink: #e9c7d6;
+      --pink-soft: #f5dce7;
+      --pink-bright: #f6cfe0;
+      --pink-deep: #d49bb4;
+      --brown: #4c3326;
+      --brown-dark: #38241a;
+      --brown-soft: rgba(76, 51, 38, 0.14);
+      --ink: #1a1614;
+      --ink-muted: #574c46;
+      --white: #ffffff;
+
+      --font-serif: 'Georgia', 'Times New Roman', Times, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --radius-pill: 999px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--cream);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(233, 199, 214, 0.22), transparent 45%),
+        radial-gradient(circle at 85% 70%, rgba(212, 155, 180, 0.16), transparent 45%);
+      color: var(--ink);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+
+    /* Crumpled watercolor paper texture overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 80;
+      opacity: 0.055;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='5' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff8ee' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='45' elevation='60'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)'/%3E%3C/svg%3E");
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font: inherit;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    .serif {
+      font-family: var(--font-serif);
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Scroll progress */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--brown);
+      z-index: 150;
+      transition: width 0.08s linear;
+    }
+
+    /* =========================================
+       SIGNATURE DARK-BROWN CAPSULE NAV BAR
+       ========================================= */
+    .nav-shell {
+      position: sticky;
+      top: 14px;
+      z-index: 120;
+      padding: 0 16px;
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .capsule-nav {
+      background: var(--brown);
+      color: var(--white);
+      border-radius: var(--radius-pill);
+      padding: 6px 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      box-shadow: 0 12px 28px -10px rgba(56, 36, 26, 0.35);
+      max-width: 100%;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .capsule-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .capsule-link {
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--white);
+      white-space: nowrap;
+      transition: background 0.25s var(--ease-out), color 0.25s ease, transform 0.2s ease;
+    }
+
+    .capsule-link:hover {
+      background: rgba(233, 199, 214, 0.18);
+    }
+
+    .capsule-link.active {
+      background: var(--pink);
+      color: var(--ink);
+    }
+
+    /* =========================================
+       BUTTONS
+       ========================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.22s var(--ease-out), background 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-brown {
+      background: var(--brown);
+      color: var(--white);
+    }
+
+    .btn-brown:hover {
+      background: var(--brown-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -8px rgba(76, 51, 38, 0.4);
+    }
+
+    .btn-pink {
+      background: var(--pink);
+      color: var(--ink);
+      border-color: var(--ink);
+      border-style: dotted;
+    }
+
+    .btn-pink:hover {
+      background: var(--pink-bright);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: var(--paper-card);
+      color: var(--ink);
+      border: 1.5px solid var(--brown);
+    }
+
+    .btn-outline:hover {
+      background: var(--brown);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    /* =========================================
+       SLIDE 1: COVER / HERO SECTION
+       ========================================= */
+    .hero-section {
+      padding: 28px 0 64px;
+    }
+
+    .hero-frame {
+      position: relative;
+      background: var(--cream);
+      border: 2px dotted var(--ink);
+      border-radius: 32px;
+      padding: 40px 44px 48px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px -24px rgba(76, 51, 38, 0.22);
+    }
+
+    .hero-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+
+    .hero-year {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .hero-main-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-brand-kicker {
+      font-family: var(--font-serif);
+      font-size: clamp(1.1rem, 2.2vw, 1.75rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .hero-script-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .hero-script-svg {
+      width: min(390px, 85vw);
+      height: auto;
+      overflow: visible;
+    }
+
+    .hero-stars-row {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .hero-role-box {
+      position: relative;
+      display: inline-block;
+      border: 2px dotted var(--ink);
+      background: rgba(255, 255, 255, 0.45);
+      padding: 18px 30px;
+      margin-bottom: 26px;
+      max-width: 100%;
+    }
+
+    .hero-role-box h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 2.3vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+
+    .pushpin-svg {
+      position: absolute;
+      top: -18px;
+      right: -12px;
+      width: 38px;
+      height: 38px;
+      filter: drop-shadow(0 4px 5px rgba(76, 51, 38, 0.22));
+      transition: transform 0.3s var(--ease-out);
+    }
+
+    .hero-role-box:hover .pushpin-svg {
+      transform: rotate(12deg) scale(1.08);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* Scrapbook Portrait Sticker Frame on Right */
+    .hero-visual-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      gap: 16px;
+    }
+
+    .sticker-portrait-card {
+      position: relative;
+      width: 100%;
+      max-width: 310px;
+      background: var(--pink);
+      border-radius: 140px 140px 28px 28px;
+      padding: 18px 18px 22px;
+      border: 2px dotted var(--brown);
+      box-shadow: 8px 10px 0 var(--brown);
+      text-align: center;
+      transition: transform 0.3s var(--ease-out);
+    }
+
+    .sticker-portrait-card:hover {
+      transform: translateY(-4px) rotate(-1deg);
+    }
+
+    .portrait-inner {
+      background: var(--paper-card);
+      border-radius: 124px 124px 18px 18px;
+      padding: 26px 18px 20px;
+      border: 1.5px solid var(--brown-soft);
+      position: relative;
+    }
+
+    .portrait-monogram {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: var(--brown);
+      color: var(--pink-bright);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 2.3rem;
+      font-weight: 800;
+      border: 4px solid var(--pink);
+      box-shadow: 0 8px 18px -6px rgba(76, 51, 38, 0.35);
+      overflow: hidden;
+    }
+
+    .portrait-monogram img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portrait-name {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .portrait-sub {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      margin-bottom: 12px;
+    }
+
+    .portrait-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .mini-pill {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--pink-soft);
+      color: var(--brown);
+    }
+
+    /* Floating decorative elements */
+    .deco-balloons {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      width: 96px;
+      pointer-events: none;
+      animation: floatY 5s ease-in-out infinite;
+    }
+
+    .deco-camera {
+      position: absolute;
+      bottom: 16px;
+      left: 22px;
+      width: 106px;
+      pointer-events: none;
+      transform: rotate(-8deg);
+      transition: transform 0.3s ease;
+    }
+
+    .hero-frame:hover .deco-camera {
+      transform: rotate(-3deg) scale(1.04);
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    /* =========================================
+       SHARED SECTION STYLES
+       ========================================= */
+    .section {
+      padding: 64px 0;
+      position: relative;
+    }
+
+    .pink-header-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--pink);
+      color: var(--ink);
+      font-family: var(--font-serif);
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 12px 42px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 28px;
+      box-shadow: 0 6px 16px -8px rgba(76, 51, 38, 0.2);
+    }
+
+    .section-center-head {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    /* =========================================
+       SLIDE 2: ABOUT ME (CONNECTED FOLDER TAB)
+       ========================================= */
+    .about-folder {
+      position: relative;
+    }
+
+    .about-tab-ear {
+      display: inline-block;
+      background: var(--pink);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 12px 28px 16px;
+      border-radius: 20px 20px 0 0;
+      margin-left: 28px;
+      margin-bottom: -8px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .about-card {
+      background: var(--pink);
+      border-radius: 26px;
+      padding: 20px;
+      position: relative;
+      box-shadow: 0 18px 36px -22px rgba(76, 51, 38, 0.28);
+    }
+
+    .about-inner-dotted {
+      border: 2px dotted var(--ink);
+      border-radius: 20px;
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      gap: 36px;
+      align-items: center;
+      position: relative;
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: -22px;
+      right: -14px;
+      width: 68px;
+      height: 68px;
+      z-index: 4;
+      filter: drop-shadow(0 6px 8px rgba(56, 36, 26, 0.3));
+    }
+
+    .about-side-card {
+      background: var(--brown);
+      color: var(--white);
+      border-radius: 28px;
+      padding: 26px 22px;
+      text-align: left;
+      box-shadow: 0 12px 24px -10px rgba(56, 36, 26, 0.45);
+      position: relative;
+    }
+
+    .about-side-title {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--pink-bright);
+      margin-bottom: 14px;
+    }
+
+    .about-stat-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .about-stat-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed rgba(246, 207, 224, 0.25);
+    }
+
+    .about-stat-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .about-stat-val {
+      font-weight: 800;
+      color: var(--pink-bright);
+      text-align: right;
+    }
+
+    .about-copy h2 {
+      font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+
+    .about-copy p {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .about-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about-highlight {
+      background: rgba(255, 255, 255, 0.55);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-weight: 800;
+    }
+
+    .about-contact-strip {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--paper-card);
+      border: 1.5px solid var(--brown);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .contact-chip:hover {
+      background: var(--brown);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .contact-chip-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-chip:hover .contact-chip-icon {
+      background: var(--pink);
+      color: var(--ink);
+    }
+
+    /* =========================================
+       SLIDE 3: WHAT I DO (4 DOTTED PINK CARDS)
+       ========================================= */
+    .services-wrap {
+      position: relative;
+    }
+
+    .scribble-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .services-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+
+    .service-card {
+      background: var(--pink);
+      border-radius: 26px;
+      padding: 14px;
+      transition: transform 0.28s var(--ease-out), box-shadow 0.28s var(--ease-out);
+      cursor: default;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px) rotate(-0.4deg);
+      box-shadow: 0 18px 34px -18px rgba(76, 51, 38, 0.32);
+    }
+
+    .service-card-inner {
+      border: 2px dotted var(--ink);
+      border-radius: 18px;
+      padding: 24px 24px 20px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .service-body-row {
+      display: grid;
+      grid-template-columns: 1fr 84px;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .service-card p {
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    .service-card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 6px;
+    }
+
+    .service-tag-mini {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--brown);
+      background: rgba(255, 255, 255, 0.55);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .service-num {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .services-tagline {
+      margin-top: 26px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+      font-style: italic;
+      font-weight: 800;
+      font-size: 1.12rem;
+      color: var(--ink);
+    }
+
+    /* =========================================
+       SLIDE 4, 5, 6: FEATURED PROJECT (VIỆT NHẬT IPT)
+       ========================================= */
+    .project-hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+      margin-bottom: 48px;
+    }
+
+    .project-brand-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink);
+      line-height: 1.05;
+      margin-bottom: 12px;
+    }
+
+    .project-intro {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 20px;
+      max-width: 44ch;
+    }
+
+    .resp-pill {
+      background: var(--pink);
+      border-radius: var(--radius-pill);
+      padding: 10px 26px;
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .resp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .resp-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.96rem;
+      line-height: 1.62;
+      color: var(--ink);
+    }
+
+    .resp-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 900;
+      color: var(--brown);
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    /* Interactive Dual Channel Mockup (TikTok + Facebook) */
+    .phone-stage {
+      background: var(--paper-card);
+      border: 2px dotted var(--brown);
+      border-radius: 28px;
+      padding: 22px;
+      box-shadow: 0 16px 32px -20px rgba(76, 51, 38, 0.25);
+    }
+
+    .phone-switcher {
+      display: flex;
+      background: var(--cream-deep);
+      border-radius: var(--radius-pill);
+      padding: 4px;
+      gap: 4px;
+      margin-bottom: 18px;
+    }
+
+    .phone-tab {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 8px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .phone-tab.active {
+      background: var(--brown);
+      color: var(--white);
+    }
+
+    .phone-device {
+      background: var(--white);
+      border: 6px solid #1e1b18;
+      border-radius: 28px;
+      padding: 16px;
+      box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.2);
+    }
+
+    .phone-notch {
+      width: 68px;
+      height: 14px;
+      background: #1e1b18;
+      border-radius: 999px;
+      margin: 0 auto 14px;
+    }
+
+    .channel-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .channel-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #154079;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.78rem;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      line-height: 1.1;
+      flex-shrink: 0;
+      border: 2px solid #e11d48;
+    }
+
+    .channel-name {
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .channel-handle {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .channel-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      text-align: center;
+      padding: 10px 6px;
+      background: var(--cream);
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .channel-stat-val {
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .channel-stat-lbl {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .channel-bio {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .channel-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .channel-thumb {
+      aspect-ratio: 9 / 12;
+      border-radius: 8px;
+      background: linear-gradient(155deg, #2d3436, #4c3326);
+      color: #fff;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-size: 0.68rem;
+      font-weight: 700;
+    }
+
+    /* =========================================
+       ẤN PHẨM - REEL & POST SHOWCASE
+       ========================================= */
+    .showcase-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .showcase-tab-btn {
+      background: var(--paper-card);
+      border: 2px dotted var(--brown);
+      border-radius: var(--radius-pill);
+      padding: 11px 28px;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .showcase-tab-btn.active {
+      background: var(--pink);
+      border-style: solid;
+      border-color: var(--brown);
+      box-shadow: 0 8px 18px -10px rgba(76, 51, 38, 0.35);
+    }
+
+    /* Reels 5-column grid (Slide 6) */
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .reel-card {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid var(--brown);
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--white);
+      cursor: pointer;
+      transition: transform 0.28s var(--ease-out), box-shadow 0.28s ease;
+    }
+
+    .reel-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 18px 30px -14px rgba(56, 36, 26, 0.45);
+    }
+
+    .reel-card.viral {
+      border-color: #d92d20;
+      box-shadow: 0 0 0 3px var(--pink);
+    }
+
+    .reel-top-badge {
+      align-self: flex-start;
+      background: rgba(26, 22, 20, 0.72);
+      backdrop-filter: blur(4px);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+    }
+
+    .reel-play-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px);
+      border: 1.5px solid rgba(255, 255, 255, 0.6);
+      display: grid;
+      place-items: center;
+      margin: auto;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .reel-card:hover .reel-play-icon {
+      transform: scale(1.12);
+      background: var(--pink);
+      color: var(--ink);
+    }
+
+    .reel-caption {
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.35;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+      margin-bottom: 8px;
+    }
+
+    .reel-views {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      background: rgba(0, 0, 0, 0.55);
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      align-self: flex-start;
+    }
+
+    .reels-summary-bar {
+      margin-top: 20px;
+      background: var(--pink-soft);
+      border: 1.5px dotted var(--brown);
+      border-radius: var(--radius-md);
+      padding: 14px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+
+    /* Posts 4-column grid (Slide 5) */
+    .posts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .fb-post-card {
+      background: var(--white);
+      border: 1.5px solid rgba(76, 51, 38, 0.18);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+    }
+
+    .fb-post-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 28px -14px rgba(76, 51, 38, 0.28);
+    }
+
+    .fb-post-head {
+      padding: 12px 14px 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fb-mini-ava {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #154079;
+      color: #fff;
+      font-size: 0.62rem;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .fb-post-copy {
+      padding: 0 14px 12px;
+      font-size: 0.8rem;
+      line-height: 1.48;
+      color: var(--ink);
+    }
+
+    .fb-post-visual {
+      padding: 16px 14px;
+      min-height: 130px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      font-weight: 800;
+      font-size: 0.86rem;
+      line-height: 1.3;
+    }
+
+    .fb-post-foot {
+      padding: 10px 14px;
+      border-top: 1px solid #f0ece6;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* =========================================
+       EXPERIENCE & CERTIFICATES
+       ========================================= */
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .timeline-card {
+      background: var(--paper-card);
+      border: 2px dotted var(--brown);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .timeline-item {
+      padding-left: 20px;
+      border-left: 3px solid var(--pink-deep);
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -8px;
+      top: 4px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--brown);
+      border: 2px solid var(--pink);
+    }
+
+    .timeline-period {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 4px;
+    }
+
+    .timeline-role {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .timeline-desc {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .skills-box {
+      background: var(--pink);
+      border-radius: 24px;
+      padding: 14px;
+    }
+
+    .skills-box-inner {
+      border: 2px dotted var(--ink);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .skills-group h3 {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .skill-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-chip {
+      background: var(--paper-card);
+      border: 1.5px solid var(--brown);
+      border-radius: var(--radius-pill);
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* =========================================
+       HOW I WORK + CONTACT + BUDGET PLANNER
+       ========================================= */
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .work-step {
+      background: var(--paper-card);
+      border: 2px dotted var(--brown);
+      border-radius: 20px;
+      padding: 22px 18px;
+      transition: transform 0.22s ease, background 0.22s ease;
+    }
+
+    .work-step:hover {
+      transform: translateY(-4px);
+      background: var(--pink-soft);
+    }
+
+    .work-step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--brown);
+      color: var(--pink-bright);
+      font-weight: 800;
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+
+    .work-step h3 {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .work-step p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    .contact-split {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .budget-card {
+      background: var(--brown);
+      color: var(--white);
+      border-radius: 26px;
+      padding: 30px;
+      box-shadow: 0 16px 34px -16px rgba(56, 36, 26, 0.42);
+    }
+
+    .budget-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: var(--pink-bright);
+      margin-bottom: 8px;
+    }
+
+    .budget-card p {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 22px;
+    }
+
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .slider-val {
+      color: var(--pink-bright);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .vintage-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(246, 207, 224, 0.25);
+      outline: none;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+    .vintage-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--pink-bright);
+      border: 3px solid var(--brown-dark);
+      cursor: pointer;
+    }
+
+    .channel-picks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .channel-pick {
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(246, 207, 224, 0.4);
+      background: transparent;
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .channel-pick.active {
+      background: var(--pink);
+      color: var(--ink);
+      border-color: var(--pink);
+    }
+
+    .budget-result-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed rgba(246, 207, 224, 0.45);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .contact-form-box {
+      background: var(--pink);
+      border-radius: 26px;
+      padding: 14px;
+    }
+
+    .contact-form-inner {
+      border: 2px dotted var(--ink);
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .contact-form-inner h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .form-field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--brown);
+      background: var(--paper-card);
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+
+    .form-control:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(76, 51, 38, 0.18);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 36px 0 48px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      border-top: 2px dotted var(--brown-soft);
+      margin-top: 24px;
+    }
+
+    /* Toast notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--brown);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      font-weight: 700;
+      z-index: 250;
+      opacity: 0;
+      transition: all 0.28s var(--ease-out);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(26, 22, 20, 0.65);
+      backdrop-filter: blur(5px);
+      z-index: 220;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--cream);
+      border: 2px dotted var(--brown);
+      border-radius: 26px;
+      max-width: 560px;
+      width: 100%;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.3);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--brown);
+      background: var(--pink);
+      color: var(--ink);
+      font-size: 1.2rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .deco-balloons { animation: none; }
+    }
+
+    /* =========================================
+       RESPONSIVE
+       ========================================= */
+    @media (max-width: 960px) {
+      .hero-main-grid,
+      .about-inner-dotted,
+      .project-hero-grid,
+      .exp-grid,
+      .contact-split {
+        grid-template-columns: 1fr;
+      }
+
+      .reels-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .posts-grid,
+      .workflow-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero-frame {
+        padding: 24px 20px 30px;
+      }
+
+      .deco-camera,
+      .deco-balloons {
+        display: none;
+      }
+
+      .about-inner-dotted {
+        padding: 24px 20px;
+      }
+
+      .services-grid,
+      .posts-grid,
+      .workflow-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reels-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .capsule-link {
+        padding: 8px 13px;
+        font-size: 0.8rem;
+      }
+    }
+
+    /* =========================================
+       LIVE INLINE EDIT MODE & FLOATING TOOLBAR
+       ========================================= */
+    .editor-dock {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 210;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      max-width: calc(100vw - 36px);
+    }
+
+    .editor-fab {
+      background: var(--brown);
+      color: var(--white);
+      border: 2px solid var(--pink);
+      border-radius: var(--radius-pill);
+      padding: 11px 18px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 12px 28px -8px rgba(56, 36, 26, 0.45);
+      transition: transform 0.2s var(--ease-out), background 0.2s ease;
+    }
+
+    .editor-fab:hover {
+      background: var(--brown-dark);
+      transform: translateY(-2px);
+    }
+
+    .editor-bar {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background: var(--brown);
+      color: var(--white);
+      border: 2px solid var(--pink);
+      border-radius: 20px;
+      padding: 10px 14px;
+      box-shadow: 0 18px 36px -10px rgba(56, 36, 26, 0.52);
+    }
+
+    body.is-editing .editor-fab {
+      display: none;
+    }
+
+    body.is-editing .editor-bar {
+      display: flex;
+    }
+
+    .editor-status {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--pink-bright);
+      padding: 0 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .editor-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      display: inline-block;
+    }
+
+    .editor-btn {
+      border: 1.5px solid rgba(246, 207, 224, 0.38);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border-radius: var(--radius-pill);
+      padding: 7px 13px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .editor-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .editor-btn.primary {
+      background: var(--pink);
+      color: var(--ink);
+      border-color: var(--pink);
+    }
+
+    .editor-btn.primary:hover {
+      background: var(--pink-bright);
+    }
+
+    .editor-color-pop {
+      display: none;
+      background: var(--paper-card);
+      color: var(--ink);
+      border: 2px dotted var(--brown);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: 0 16px 32px -10px rgba(56, 36, 26, 0.35);
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .editor-color-pop.open {
+      display: flex;
+    }
+
+    .color-pick-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .color-pick-item input[type="color"] {
+      width: 26px;
+      height: 26px;
+      border: 1.5px solid var(--brown);
+      border-radius: 50%;
+      padding: 0;
+      background: none;
+      cursor: pointer;
+    }
+
+    /* Visual cues for editable elements in Edit Mode */
+    body.is-editing [contenteditable="true"] {
+      outline: 1.5px dashed rgba(76, 51, 38, 0.48);
+      outline-offset: 3px;
+      border-radius: 6px;
+      cursor: text;
+      transition: outline-color 0.15s ease, background 0.15s ease;
+    }
+
+    body.is-editing [contenteditable="true"]:hover {
+      outline-color: #d92d7a;
+      background: rgba(246, 207, 224, 0.22);
+    }
+
+    body.is-editing [contenteditable="true"]:focus {
+      outline: 2px solid #d92d7a;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink);
+    }
+
+    body.is-editing .reel-card [contenteditable="true"]:focus {
+      background: rgba(26, 22, 20, 0.85);
+      color: var(--white);
+    }
+
+    .media-edit-btn {
+      display: none;
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 10;
+      background: var(--brown);
+      color: var(--white);
+      border: 1.5px solid var(--pink);
+      border-radius: var(--radius-pill);
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    body.is-editing .media-edit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .fb-post-visual {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .reel-card {
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- SIGNATURE DARK-BROWN CAPSULE NAVIGATION -->
+  <header class="nav-shell">
+    <nav class="capsule-nav" aria-label="Điều hướng Portfolio">
+      <a href="#about" class="capsule-link active" data-section="about">About me</a>
+      <a href="#what-i-do" class="capsule-link" data-section="what-i-do">What I Do</a>
+      <a href="#featured-project" class="capsule-link" data-section="featured-project">Featured Project</a>
+      <a href="#experience" class="capsule-link" data-section="experience">Experience &amp; Certificates</a>
+      <a href="#contact" class="capsule-link" data-section="contact">How I Work + Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SLIDE 1: VINTAGE SCRAPBOOK COVER -->
+    <section class="hero-section" id="cover">
+      <div class="container">
+        <div class="hero-frame">
+          <!-- Floating 3D Glossy Pink Star Balloons (top-right) -->
+          <svg class="deco-balloons" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="starGloss" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="35%" stop-color="#f8d2e2" />
+                <stop offset="100%" stop-color="#d591b0" />
+              </radialGradient>
+            </defs>
+            <path d="M44 14 L52 30 L70 33 L57 46 L60 64 L44 55 L28 64 L31 46 L18 33 L36 30 Z" fill="url(#starGloss)" stroke="#c782a1" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M88 38 L94 50 L108 52 L98 62 L100 76 L88 69 L76 76 L78 62 L68 52 L82 50 Z" fill="url(#starGloss)" stroke="#c782a1" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M72 8 L76 16 L85 17 L78 24 L80 33 L72 28 L64 33 L66 24 L59 17 L68 16 Z" fill="url(#starGloss)" stroke="#c782a1" stroke-width="1.2" stroke-linejoin="round" />
+          </svg>
+
+          <!-- Vintage Pink Bow Camera (bottom-left) -->
+          <svg class="deco-camera" viewBox="0 0 130 92" fill="none" aria-hidden="true">
+            <rect x="8" y="20" width="96" height="62" rx="12" fill="#e6c3ce" stroke="#4c3326" stroke-width="2" />
+            <rect x="18" y="30" width="54" height="42" rx="6" fill="#f7f1ea" stroke="#4c3326" stroke-width="1.8" />
+            <circle cx="88" cy="54" r="11" fill="#f4dce5" stroke="#4c3326" stroke-width="1.8" />
+            <circle cx="88" cy="54" r="5" fill="#d49bb4" />
+            <rect x="26" y="13" width="20" height="7" rx="3" fill="#4c3326" />
+            <circle cx="88" cy="34" r="4" fill="#4c3326" />
+            <!-- Satin ribbon bow -->
+            <path d="M104 42 C118 30, 124 46, 108 48 C124 52, 118 68, 104 54" fill="#f6cfe0" stroke="#4c3326" stroke-width="1.6" />
+            <circle cx="105" cy="48" r="4" fill="#d49bb4" stroke="#4c3326" stroke-width="1.4" />
+          </svg>
+
+          <div class="hero-top-row">
+            <span class="hero-year">Portfolio 2026</span>
+            <span class="mini-pill" style="background: var(--pink); color: var(--ink);">B2B • F&amp;B • Thời trang</span>
+          </div>
+
+          <div class="hero-main-grid">
+            <div>
+              <div class="hero-brand-kicker">NGỌC MỮ LÀM MARKETING</div>
+
+              <!-- Custom Hand-lettered Pink Outlined "Portfolio" Script -->
+              <div class="hero-script-wrap">
+                <svg class="hero-script-svg" viewBox="0 0 430 120" role="img" aria-label="Portfolio">
+                  <text x="8" y="88" font-family="'Brush Script MT', 'Segoe Script', 'Snell Roundhand', cursive" font-size="96" font-style="italic" font-weight="700" fill="#f6cfe0" stroke="#1a1614" stroke-width="2.4" paint-order="stroke fill" letter-spacing="-1">Portfolio</text>
+                </svg>
+                <div class="hero-stars-row" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.5"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.5"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.5"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.5"/></svg>
+                  <svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.5"/></svg>
+                </div>
+              </div>
+
+              <div class="hero-role-box">
+                <!-- Pink Pushpin -->
+                <svg class="pushpin-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M19 23 L10 36" stroke="#6d5d56" stroke-width="2.2" stroke-linecap="round"/>
+                  <ellipse cx="23" cy="20" rx="10" ry="6" transform="rotate(-35 23 20)" fill="#f2c6d7" stroke="#4c3326" stroke-width="1.4"/>
+                  <ellipse cx="29" cy="11" rx="8" ry="5" transform="rotate(-35 29 11)" fill="#f8dce7" stroke="#4c3326" stroke-width="1.4"/>
+                </svg>
+                <h1>Performance Marketer &amp;<br />Content Creator</h1>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#featured-project" class="btn btn-brown" id="heroProjectBtn">Xem dự án Việt Nhật IPT →</a>
+                <a href="#contact" class="btn btn-pink" id="heroContactBtn">Nhận tư vấn Marketing</a>
+              </div>
+            </div>
+
+            <!-- Creator Sticker Card -->
+            <div class="hero-visual-col">
+              <div class="sticker-portrait-card">
+                <div class="portrait-inner">
+                  <div class="portrait-monogram" id="avatarPreview" title="Bấm để thử thay ảnh chân dung của bạn">
+                    HN
+                  </div>
+                  <div class="portrait-name">Huyền Ngọc</div>
+                  <div class="portrait-sub">Trưởng nhóm Marketing • 3 năm KN</div>
+                  <div class="portrait-badges">
+                    <span class="mini-pill">Facebook Ads</span>
+                    <span class="mini-pill">TikTok Ads</span>
+                    <span class="mini-pill">Google Ads</span>
+                    <span class="mini-pill">Reel 1,2M Views</span>
+                  </div>
+                  <label style="display: inline-block; margin-top: 12px; font-size: 0.76rem; color: var(--brown); text-decoration: underline; cursor: pointer;">
+                    + Tải ảnh chân dung của bạn lên xem thử
+                    <input type="file" id="avatarUpload" accept="image/*" style="display: none;" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: ABOUT ME -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-folder reveal">
+          <div class="about-tab-ear">About me</div>
+          <div class="about-card">
+            <!-- Chocolate Brown Wax Seal -->
+            <svg class="wax-seal" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+              <path d="M40 6 C52 5, 65 11, 71 22 C76 32, 74 47, 68 58 C61 70, 48 75, 35 73 C21 71, 10 61, 8 47 C6 33, 12 18, 24 11 C29 8, 34 6, 40 6 Z" fill="#4c3326" />
+              <circle cx="40" cy="40" r="24" fill="#5e4031" stroke="#38241a" stroke-width="2" />
+              <text x="40" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#e9c7d6">HN</text>
+            </svg>
+
+            <div class="about-inner-dotted">
+              <aside class="about-side-card">
+                <div class="about-side-title">Hồ sơ nhanh</div>
+                <ul class="about-stat-list">
+                  <li>
+                    <span>Kinh nghiệm</span>
+                    <span class="about-stat-val">3 năm Marketing</span>
+                  </li>
+                  <li>
+                    <span>Vai trò hiện tại</span>
+                    <span class="about-stat-val">Trưởng nhóm MKT (B2B)</span>
+                  </li>
+                  <li>
+                    <span>Kênh chạy Ads</span>
+                    <span class="about-stat-val">FB • Google • TikTok</span>
+                  </li>
+                  <li>
+                    <span>Lĩnh vực</span>
+                    <span class="about-stat-val">B2B • F&amp;B • Thời trang</span>
+                  </li>
+                  <li>
+                    <span>Reel nổi bật</span>
+                    <span class="about-stat-val">1,2 triệu lượt xem</span>
+                  </li>
+                </ul>
+              </aside>
+
+              <div class="about-copy">
+                <h2>Chào bạn, mình là Huyền</h2>
+                <p>
+                  Mình có 3 năm làm marketing, hiện là <strong>Performance Marketer &amp; Content Creator</strong>, hiện mình đang làm Trưởng nhóm Marketing tại một doanh nghiệp B2B. Mình trực tiếp lên kế hoạch, triển khai và tối ưu quảng cáo trên <strong>Facebook, Google và TikTok</strong>, và đã có kinh nghiệm làm việc với doanh nghiệp B2B, F&amp;B và thời trang.
+                </p>
+                <p>
+                  Mình hiểu chủ quán nhỏ thường bận việc nội bộ, nhân sự, ít thời gian làm truyền thông, và rất sợ chạy quảng cáo mà không biết tiền đi đâu. Vì vậy mình làm theo cách: <span class="about-highlight">mục tiêu rõ ràng, chi tiêu minh bạch, báo cáo dễ hiểu.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Contact Strip (verbatim from Slide 2) -->
+          <div class="about-contact-strip">
+            <button type="button" class="contact-chip" data-copy="0375 582 464" id="copyPhoneBtn">
+              <span class="contact-chip-icon" aria-hidden="true">☎</span>
+              <span class="mono">0375 582 464</span>
+            </button>
+            <button type="button" class="contact-chip" data-copy="Huyentran35316@gmail.com" id="copyEmailBtn">
+              <span class="contact-chip-icon" aria-hidden="true">✉</span>
+              <span>Huyentran35316@gmail.com</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: WHAT I DO -->
+    <section class="section" id="what-i-do">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <div class="pink-header-pill">WHAT I DO</div>
+        </div>
+
+        <div class="services-wrap reveal">
+          <!-- Hand-drawn brown marker scribble behind cards -->
+          <svg class="scribble-bg" viewBox="0 0 1100 520" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-20 260 C 40 160, 120 340, 180 230 C 210 180, 160 150, 140 200 C 120 250, 210 310, 290 250" stroke="#4c3326" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.22" />
+            <path d="M840 330 C 900 420, 960 320, 1020 400 C 1060 440, 1090 360, 1130 390" stroke="#4c3326" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.22" />
+          </svg>
+
+          <div class="services-grid">
+            <!-- 01 -->
+            <article class="service-card">
+              <div class="service-card-inner">
+                <div>
+                  <h3>LÊN KẾ HOẠCH + VIẾT CONTENT</h3>
+                  <div class="service-body-row">
+                    <p>Caption, kịch bản video ngắn và lịch đăng bài rõ ràng để kênh của bạn luôn hoạt động đều đặn và thu hút đúng khách hàng.</p>
+                    <svg width="78" height="78" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                      <rect x="14" y="14" width="44" height="54" rx="6" fill="#fbf8f3" stroke="#4c3326" stroke-width="2" transform="rotate(-6 14 14)"/>
+                      <rect x="24" y="12" width="44" height="54" rx="6" fill="#f5efe6" stroke="#4c3326" stroke-width="2" transform="rotate(4 24 12)"/>
+                      <line x1="30" y1="28" x2="56" y2="30" stroke="#4c3326" stroke-width="2" stroke-linecap="round"/>
+                      <line x1="29" y1="38" x2="54" y2="40" stroke="#4c3326" stroke-width="2" stroke-linecap="round"/>
+                      <line x1="28" y1="48" x2="46" y2="49" stroke="#d49bb4" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="service-card-foot">
+                  <span class="service-tag-mini">Content Calendar • Script</span>
+                  <span class="service-num mono">01</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="service-card">
+              <div class="service-card-inner">
+                <div>
+                  <h3>LÊN CHIẾN DỊCH + CHẠY ADS</h3>
+                  <div class="service-body-row">
+                    <p>Facebook, TikTok, Google. Đưa quảng cáo đến đúng người quanh khu vực của bạn, mỗi đồng chi ra đều theo dõi được.</p>
+                    <svg width="78" height="78" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                      <path d="M18 42 L56 22 L56 58 L18 46 Z" fill="#fbf8f3" stroke="#4c3326" stroke-width="2.2" stroke-linejoin="round"/>
+                      <rect x="12" y="39" width="8" height="10" rx="2" fill="#4c3326"/>
+                      <path d="M24 48 L29 63 L21 63 L18 48" fill="#4c3326"/>
+                      <path d="M62 32 L70 28 M64 40 L72 40 M62 48 L70 52" stroke="#4c3326" stroke-width="2.4" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="service-card-foot">
+                  <span class="service-tag-mini">Facebook • TikTok • Google</span>
+                  <span class="service-num mono">02</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="service-card">
+              <div class="service-card-inner">
+                <div>
+                  <h3>QUAY CHỤP + EDIT</h3>
+                  <div class="service-body-row">
+                    <p>Hình ảnh và video sản phẩm, không gian đủ đẹp, bắt đúng điểm chạm thị giác để giữ chân người xem và tăng chuyển đổi.</p>
+                    <svg width="78" height="78" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                      <rect x="10" y="24" width="60" height="40" rx="8" fill="#fbf8f3" stroke="#4c3326" stroke-width="2.2"/>
+                      <rect x="22" y="16" width="18" height="8" rx="3" fill="#4c3326"/>
+                      <circle cx="40" cy="44" r="13" fill="#e9c7d6" stroke="#4c3326" stroke-width="2.2"/>
+                      <circle cx="40" cy="44" r="6" fill="#4c3326"/>
+                      <circle cx="59" cy="33" r="3" fill="#4c3326"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="service-card-foot">
+                  <span class="service-tag-mini">Short Video • Reel • Photo</span>
+                  <span class="service-num mono">03</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="service-card">
+              <div class="service-card-inner">
+                <div>
+                  <h3>LẬP BÁO CÁO HÀNG THÁNG</h3>
+                  <div class="service-body-row">
+                    <p>Đã chi bao nhiêu, được bao nhiêu khách và tin nhắn, đo lường chuyển đổi, đánh giá hiệu quả và đề xuất bước tối ưu tiếp theo.</p>
+                    <svg width="78" height="78" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                      <path d="M10 42 L68 18 L52 64 L36 48 Z" fill="#4c3326" stroke="#1a1614" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M68 18 L36 48 L36 60 L44 52" fill="#e9c7d6" stroke="#1a1614" stroke-width="1.8" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="service-card-foot">
+                  <span class="service-tag-mini">Minh bạch • Dễ hiểu</span>
+                  <span class="service-num mono">04</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="services-tagline">
+            <span>Làm Marketing chẳng tốn mấy đồng</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.6"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3L22 9.2l-5 4.8 1.2 7L12 17.6 5.8 21 7 14 2 9.2l7.1-.9z" fill="#f6cfe0" stroke="#1a1614" stroke-width="1.6"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDES 4, 5, 6: FEATURED PROJECT — VIỆT NHẬT IPT -->
+    <section class="section" id="featured-project">
+      <div class="container">
+        <div class="project-hero-grid reveal">
+          <div>
+            <span class="mini-pill" style="background: var(--brown); color: var(--pink-bright); margin-bottom: 12px; display: inline-block;">Featured Project • B2B Manufacturing</span>
+            <h2 class="project-brand-title">VIỆT NHẬT IPT</h2>
+            <p class="project-intro">
+              Việt Nhật IPT là nhà sản xuất vật liệu đóng gói và cách nhiệt B2B với 5 nhà máy trên cả nước.
+            </p>
+
+            <div class="resp-pill">TRÁCH NHIỆM CÔNG VIỆC</div>
+
+            <ul class="resp-list">
+              <li>
+                <strong>Hoạch định chiến lược và nghiên cứu thị trường:</strong> Nghiên cứu sâu về hành vi người tiêu dùng và thị trường để kiểm chứng chiến lược trước khi triển khai. Xây dựng và thực thi kế hoạch nội dung đa kênh (theo tuần, tháng, quý) bám sát mục tiêu kinh doanh.
+              </li>
+              <li>
+                <strong>Sáng tạo và quản lý nội dung:</strong> Quản lý hoạt động hằng ngày trên Facebook, Instagram và TikTok.
+              </li>
+              <li>
+                <strong>Lên ý tưởng quay video + edit</strong> trực tiếp tại xưởng sản xuất.
+              </li>
+              <li>
+                <strong>Phân tích hiệu quả:</strong> Theo dõi dữ liệu chiến dịch và chỉ số mạng xã hội để đánh giá hiệu quả, tối ưu chiến lược tiếp theo.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Interactive Channel Preview (TikTok / Facebook) -->
+          <div class="phone-stage">
+            <div class="phone-switcher" role="tablist">
+              <button type="button" class="phone-tab active" data-channel="tiktok" role="tab" aria-selected="true">TikTok Channel</button>
+              <button type="button" class="phone-tab" data-channel="facebook" role="tab" aria-selected="false">Facebook Page</button>
+            </div>
+            <div class="phone-device" id="phoneDevice">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ẤN PHẨM - REEL & ẤN PHẨM - POST INTERACTIVE TABS -->
+        <div class="reveal">
+          <div class="showcase-tabs" role="tablist">
+            <button type="button" class="showcase-tab-btn active" data-showcase="reels" id="tabReels">ẤN PHẨM - REEL (1,67M+ Views)</button>
+            <button type="button" class="showcase-tab-btn" data-showcase="posts" id="tabPosts">ẤN PHẨM - POST (Facebook)</button>
+          </div>
+
+          <!-- REELS PANEL -->
+          <div id="panelReels">
+            <div class="reels-grid" id="reelsGrid">
+              <!-- Rendered by JS -->
+            </div>
+            <div class="reels-summary-bar">
+              <div>
+                <strong>Tổng lượt xem 5 Reel tiêu biểu:</strong> <span class="mono" style="font-weight: 800; color: var(--brown);">1.671.000+ views tự nhiên</span> (cao nhất đạt <strong>1,2 triệu lượt xem</strong> tại xưởng sản xuất).
+              </div>
+              <span style="font-size: 0.84rem; color: var(--ink-muted);">Bấm vào từng Reel để xem góc nội dung</span>
+            </div>
+          </div>
+
+          <!-- POSTS PANEL -->
+          <div id="panelPosts" style="display: none;">
+            <div class="posts-grid" id="postsGrid">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CERTIFICATES -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <div class="pink-header-pill">EXPERIENCE &amp; CERTIFICATES</div>
+        </div>
+
+        <div class="exp-grid reveal">
+          <div class="timeline-card">
+            <div class="timeline-item">
+              <div class="timeline-period">HIỆN TẠI • B2B</div>
+              <h3 class="timeline-role">Trưởng nhóm Marketing — Việt Nhật IPT</h3>
+              <p class="timeline-desc">
+                Hoạch định chiến lược truyền thông đa kênh (Facebook, Instagram, TikTok), trực tiếp lên ý tưởng quay dựng video sản xuất đạt mốc <strong>1,2 triệu views</strong> và phân tích dữ liệu tối ưu chuyển đổi cho hệ thống 5 nhà máy trên cả nước.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-period">3 NĂM KINH NGHIỆM • ĐA NGÀNH</div>
+              <h3 class="timeline-role">Performance Marketer &amp; Content Creator</h3>
+              <p class="timeline-desc">
+                Trực tiếp lên kế hoạch, triển khai và tối ưu quảng cáo trên <strong>Facebook Ads, Google Ads và TikTok Ads</strong> cho các doanh nghiệp thuộc nhóm ngành <strong>B2B, F&amp;B và Thời trang</strong> — đặc biệt đồng hành cùng chủ quán nhỏ tối ưu ngân sách hiệu quả.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-period">CHỨNG CHỈ &amp; ĐÀO TẠO</div>
+              <h3 class="timeline-role">Chuyên môn Performance &amp; Content</h3>
+              <p class="timeline-desc">
+                Cập nhật liên tục chính sách &amp; thuật toán Meta Business, TikTok Shop/Ads, Google Ads và đo lường chuyển đổi thực tế. <em>(Sẵn sàng bổ sung danh sách chứng chỉ cụ thể của bạn tại đây)</em>.
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-box">
+            <div class="skills-box-inner">
+              <div class="skills-group">
+                <h3>Nền tảng Quảng cáo</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip">Facebook Ads</span>
+                  <span class="skill-chip">TikTok Ads</span>
+                  <span class="skill-chip">Google Ads</span>
+                  <span class="skill-chip">Local Area Targeting</span>
+                </div>
+              </div>
+
+              <div class="skills-group">
+                <h3>Sáng tạo &amp; Sản xuất</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip">Content Planning</span>
+                  <span class="skill-chip">Kịch bản Video ngắn</span>
+                  <span class="skill-chip">Quay chụp sản phẩm</span>
+                  <span class="skill-chip">Edit Reel / TikTok</span>
+                </div>
+              </div>
+
+              <div class="skills-group">
+                <h3>Đo lường &amp; Báo cáo</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip">Báo cáo minh bạch</span>
+                  <span class="skill-chip">Theo dõi tin nhắn &amp; đơn</span>
+                  <span class="skill-chip">Phân tích hiệu quả kênh</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW I WORK + CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <div class="pink-header-pill">HOW I WORK + CONTACT</div>
+        </div>
+
+        <div class="workflow-grid reveal">
+          <article class="work-step">
+            <div class="work-step-num mono">01</div>
+            <h3>Hiểu rõ bài toán quán / DN</h3>
+            <p>Trao đổi mục tiêu doanh thu, tệp khách hàng quanh khu vực và ngân sách bạn sẵn sàng chi.</p>
+          </article>
+          <article class="work-step">
+            <div class="work-step-num mono">02</div>
+            <h3>Kế hoạch &amp; Lịch bài rõ ràng</h3>
+            <p>Chốt lịch đăng bài, kịch bản video ngắn và phương án chạy Ads chi tiết trước khi triển khai.</p>
+          </article>
+          <article class="work-step">
+            <div class="work-step-num mono">03</div>
+            <h3>Quay chụp &amp; Tối ưu Ads</h3>
+            <p>Sản xuất nội dung thực tế, chạy quảng cáo đúng tệp và tối ưu hằng ngày để không lãng phí tiền.</p>
+          </article>
+          <article class="work-step">
+            <div class="work-step-num mono">04</div>
+            <h3>Báo cáo dễ hiểu cuối tháng</h3>
+            <p>Rõ ràng đã chi bao nhiêu, mang về bao nhiêu tin nhắn/khách hàng và đề xuất cho tháng sau.</p>
+          </article>
+        </div>
+
+        <div class="contact-split reveal">
+          <!-- Interactive Budget Estimator for Small Business / F&B / B2B -->
+          <div class="budget-card">
+            <h3>Dự trù nhanh kế hoạch Marketing</h3>
+            <p>Chọn ngân sách &amp; kênh bạn muốn triển khai để xem gợi ý phân bổ phù hợp nhất — <em>làm Marketing chẳng tốn mấy đồng</em>.</p>
+
+            <div class="slider-head">
+              <label for="budgetSlider">Ngân sách Ads dự kiến / tháng</label>
+              <span class="slider-val mono" id="budgetDisplay">15 triệu VNĐ</span>
+            </div>
+            <input type="range" id="budgetSlider" class="vintage-range" min="5" max="100" step="5" value="15" />
+
+            <div class="slider-head" style="margin-bottom: 10px;">
+              <span>Lĩnh vực của bạn</span>
+            </div>
+            <div class="channel-picks" id="bizPicks">
+              <button type="button" class="channel-pick active" data-biz="F&amp;B / Quán nhỏ">F&amp;B / Quán nhỏ</button>
+              <button type="button" class="channel-pick" data-biz="Thời trang">Thời trang</button>
+              <button type="button" class="channel-pick" data-biz="Doanh nghiệp B2B">Doanh nghiệp B2B</button>
+            </div>
+
+            <div class="budget-result-box" id="budgetRecommendation">
+              <!-- Populated by JS -->
+            </div>
+
+            <button type="button" class="btn btn-pink" id="applyPlanBtn" style="width: 100%; border-style: solid;">
+              Đưa gợi ý này vào form liên hệ →
+            </button>
+          </div>
+
+          <!-- Direct Contact Form -->
+          <div class="contact-form-box">
+            <div class="contact-form-inner">
+              <h3>Nhắn cho Huyền để bắt đầu nhé!</h3>
+              <p style="font-size: 0.9rem; color: var(--ink-muted); margin-bottom: 18px;">
+                Hoặc liên hệ trực tiếp Zalo/SĐT <strong class="mono">0375 582 464</strong> • <strong>Huyentran35316@gmail.com</strong>
+              </p>
+
+              <form id="contactForm" novalidate>
+                <div class="form-field">
+                  <label for="cName">Tên của bạn *</label>
+                  <input id="cName" class="form-control" type="text" placeholder="VD: Anh Minh / Chị Lan" required />
+                </div>
+                <div class="form-field">
+                  <label for="cPhone">Số điện thoại / Zalo hoặc Email *</label>
+                  <input id="cPhone" class="form-control" type="text" placeholder="09xx xxx xxx" required />
+                </div>
+                <div class="form-field">
+                  <label for="cMsg">Bạn đang kinh doanh gì &amp; muốn Huyền hỗ trợ phần nào? *</label>
+                  <textarea id="cMsg" class="form-control" rows="4" placeholder="VD: Mình có quán cà phê / shop thời trang, muốn làm content và chạy ads quanh khu vực..." required></textarea>
+                </div>
+                <p id="cError" style="color: #b42318; font-size: 0.84rem; font-weight: 700; margin-bottom: 10px; display: none;"></p>
+                <button type="submit" class="btn btn-brown" style="width: 100%;">Gửi thông tin cho Huyền →</button>
+              </form>
+
+              <div id="cSuccess" style="display: none; padding: 12px 0;">
+                <h4 class="serif" style="font-size: 1.25rem; margin-bottom: 8px;">Cảm ơn bạn đã nhắn tin!</h4>
+                <p style="font-size: 0.92rem; margin-bottom: 14px;">Huyền đã ghi nhận thông tin và sẽ phản hồi sớm nhất qua Zalo/Email bạn để lại.</p>
+                <div id="cSummary" style="background: var(--paper-card); border: 1.5px dotted var(--brown); border-radius: 12px; padding: 14px; font-size: 0.86rem; margin-bottom: 14px;"></div>
+                <button type="button" class="btn btn-outline" id="cReset">Gửi thêm tin nhắn khác</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="serif" style="font-weight: 800; font-size: 1.05rem; color: var(--ink); margin-bottom: 6px;">NGỌC MỮ LÀM MARKETING • Portfolio 2026</div>
+      <div>Huyền Ngọc — Performance Marketer &amp; Content Creator • 0375 582 464 • Huyentran35316@gmail.com</div>
+    </div>
+  </footer>
+
+  <!-- DETAIL MODAL FOR REELS & POSTS -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng">×</button>
+      <div id="modalTag" class="mini-pill" style="display: inline-block; margin-bottom: 10px;"></div>
+      <h3 class="serif" id="modalHeading" style="font-size: 1.35rem; margin-bottom: 12px;"></h3>
+      <div id="modalBody" style="font-size: 0.94rem; line-height: 1.65; color: var(--ink);"></div>
+    </div>
+  </div>
+
+  <!-- LIVE INLINE EDITOR DOCK -->
+  <div class="editor-dock" id="editorDock" data-editor-ui="true">
+    <div class="editor-color-pop" id="editorColorPop">
+      <label class="color-pick-item">
+        <span>Nền kem</span>
+        <input type="color" id="pickCream" value="#f5efe6" />
+      </label>
+      <label class="color-pick-item">
+        <span>Hồng phấn</span>
+        <input type="color" id="pickPink" value="#e9c7d6" />
+      </label>
+      <label class="color-pick-item">
+        <span>Nâu đậm</span>
+        <input type="color" id="pickBrown" value="#4c3326" />
+      </label>
+      <button type="button" class="editor-btn" id="resetColorsBtn" style="color: var(--ink); border-color: var(--brown);">Mặc định</button>
+    </div>
+
+    <button type="button" class="editor-fab" id="enterEditBtn">
+      <span aria-hidden="true">✎</span>
+      <span>Chỉnh sửa trực tiếp</span>
+    </button>
+
+    <div class="editor-bar" id="editorBar" role="toolbar" aria-label="Thanh công cụ chỉnh sửa trực tiếp">
+      <span class="editor-status"><span class="editor-dot"></span>Đang sửa (bấm vào chữ/ảnh)</span>
+      <button type="button" class="editor-btn" id="toggleColorBtn">🎨 Đổi màu</button>
+      <button type="button" class="editor-btn" id="resetEditsBtn">↺ Khôi phục</button>
+      <button type="button" class="editor-btn primary" id="exportHtmlBtn">💾 Tải HTML gửi khách</button>
+      <button type="button" class="editor-btn" id="exitEditBtn">✕ Xong</button>
+    </div>
+    <input type="file" id="mediaUploadInput" accept="image/*" style="display: none;" />
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      /* =========================================
+         DATA (FROM USER'S CANVA PORTFOLIO)
+         ========================================= */
+      const CHANNEL_PREVIEWS = {
+        tiktok: {
+          name: 'Việt Nhật IPT',
+          handle: '@vietnhat062011 • Tài khoản doanh nghiệp',
+          stats: [
+            { val: '1', lbl: 'Đang follow' },
+            { val: '631', lbl: 'Follower' },
+            { val: '1.995', lbl: 'Thích' }
+          ],
+          bio: 'Nhà sản xuất vật liệu đóng gói & cách nhiệt B2B (5 nhà máy). Hotline: 0968136600 • Congtyvietnhat2011@gmail.com',
+          thumbs: [
+            { title: 'Xưởng xốp hơi', views: '1,2M' },
+            { title: 'Dây chuyền cách nhiệt', views: '187K' },
+            { title: 'Kho đóng hàng', views: '5.636' }
+          ]
+        },
+        facebook: {
+          name: 'Công ty CP Vật Liệu Cách Nhiệt Việt Nhật',
+          handle: 'Doanh nghiệp địa phương • vietnhatco.com.vn',
+          stats: [
+            { val: '5', lbl: 'Nhà máy' },
+            { val: 'HN & HCM', lbl: 'Phủ sóng' },
+            { val: '66+', lbl: 'Bình luận/bài' }
+          ],
+          bio: 'Cung cấp túi niêm phong chống sốc, xốp hơi, xốp foam cách nhiệt giá gốc tại xưởng. Hotline: 0968136600.',
+          thumbs: [
+            { title: 'Túi niêm phong sỉ', views: '66 cmt' },
+            { title: '10.000 đơn hàng', views: '23 like' },
+            { title: 'Chiết khấu đại lý', views: 'Inbox' }
+          ]
+        }
+      };
+
+      const REELS_DATA = [
+        {
+          views: '43K',
+          title: 'Quy trình kiểm tra cuộn cách nhiệt tại xưởng',
+          angle: 'Góc quay đời thực kỹ thuật viên cầm điện thoại kiểm đơn trực tiếp cạnh cuộn vật liệu — tạo sự tin cậy cho khách B2B.',
+          bg: 'linear-gradient(160deg, #4b5563 0%, #2b3036 100%)',
+          viral: false
+        },
+        {
+          views: '187K',
+          title: 'Xưởng sản xuất cách nhiệt Việt Nhật IPT',
+          angle: 'Quay cận cảnh dây chuyền cán màng cách nhiệt chống nóng mái tôn — đánh đúng nhu cầu công trình & nhà xưởng.',
+          bg: 'linear-gradient(160deg, #52433a 0%, #241d19 100%)',
+          viral: false
+        },
+        {
+          views: '1,2 triệu',
+          title: 'Xưởng sản xuất xốp hơi đóng hàng Việt Nhật IPT',
+          angle: 'Video viral 1,2 triệu lượt xem quay trực tiếp máy thổi xốp hơi tốc độ cao kèm hotline 096 813 6600 rõ nét, kéo lượng lớn tin nhắn hỏi nhập sỉ.',
+          bg: 'linear-gradient(160deg, #8b3a2b 0%, #381813 100%)',
+          viral: true
+        },
+        {
+          views: '161K',
+          title: 'Cách nhiệt Việt Nhật — Mua trực tiếp tại xưởng',
+          angle: 'Khung cảnh kho hàng quy mô lớn đang bốc xếp cuộn cách nhiệt, nhấn mạnh thông điệp giá gốc không qua trung gian.',
+          bg: 'linear-gradient(160deg, #7c2d36 0%, #2b1318 100%)',
+          viral: false
+        },
+        {
+          views: '80K',
+          title: 'Dây chuyền băng tải xốp hơi đóng hàng',
+          angle: 'Góc quay ASMR máy móc vận hành nhịp nhàng tạo hiệu ứng thị giác giữ chân người xem trọn video.',
+          bg: 'linear-gradient(160deg, #2d4c3e 0%, #16241d 100%)',
+          viral: false
+        }
+      ];
+
+      const POSTS_DATA = [
+        {
+          date: '12 Tháng 2',
+          headline: '❌ NGUỒN TÚI NIÊM PHONG GIÁ SỈ CHO SHOP & KHO ĐÓNG HÀNG',
+          excerpt: 'Cung cấp số lượng lớn cho shop bán hàng online, kho đóng gói và đơn vị vận chuyển TMĐT. Giá sỉ tận gốc — giao nhanh toàn quốc.',
+          visualBg: '#fef08a',
+          visualColor: '#1a1614',
+          visualText: '4 dòng sản phẩm chủ lực: Túi đóng hàng • Túi niêm phong chống sốc • Túi xốp foam • Túi xốp hơi',
+          stats: 'Kèm link nhóm sỉ & m.me'
+        },
+        {
+          date: '8 Tháng 11, 2024',
+          headline: '🔥🔥 TÚI NIÊM PHONG CHỐNG SỐC VIỆT NHẬT — XU HƯỚNG ĐÓNG GÓI',
+          excerpt: 'Liên hệ hợp tác đại lý 0968 136 600 • Chiết khấu tốt cho đại lý • Đặt mọi kích thước theo yêu cầu.',
+          visualBg: '#f3d7e4',
+          visualColor: '#1a1614',
+          visualText: 'TÚI NIÊM PHONG CHỐNG SỐC • NHẬP SỈ GIÁ TẠI XƯỞNG',
+          stats: '5 thích • 1 chia sẻ'
+        },
+        {
+          date: '27 Tháng 1, 2024',
+          headline: 'ĐỒNG HÀNH TRÊN HÀNH TRÌNH 10.000 ĐƠN HÀNG CÙNG VỚI SHOP',
+          excerpt: 'Đa dạng màu sắc & kích thước cho shop thời trang, mỹ phẩm, phụ kiện. Giá gốc tại xưởng — mua sỉ ngay.',
+          visualBg: '#fce7f3',
+          visualColor: '#1a1614',
+          visualText: 'TÚI NIÊM PHONG CHỐNG SỐC • GIÁ GỐC TẠI XƯỞNG',
+          stats: '23 thích • 4 chia sẻ'
+        },
+        {
+          date: '16 Tháng 5',
+          headline: '🔥 ĐÓNG GÓI 1000 ĐƠN/NGÀY KHÔNG LO VỀ CHI PHÍ',
+          excerpt: 'Nhập sỉ túi niêm phong tại xưởng sản xuất chỉ từ 2x/kg. Kêu gọi trực tiếp chủ shop & kho lớn để lại bình luận nhận báo giá.',
+          visualBg: '#e11d48',
+          visualColor: '#ffffff',
+          visualText: 'ĐÓNG GÓI 1000 ĐƠN/NGÀY CHỈ TỪ 2x/KG — HOTLINE 0968.136.600',
+          stats: '66 bình luận • 13 chia sẻ'
+        }
+      ];
+
+      /* =========================================
+         1. SCROLL PROGRESS & ACTIVE CAPSULE NAV
+         ========================================= */
+      const progressBar = document.getElementById('scrollProgress');
+      const navLinks = document.querySelectorAll('.capsule-link');
+      const sections = ['about', 'what-i-do', 'featured-project', 'experience', 'contact']
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+      window.addEventListener('scroll', () => {
+        const st = window.scrollY;
+        const dh = document.documentElement.scrollHeight - window.innerHeight;
+        progressBar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+
+        let currentId = 'about';
+        sections.forEach(sec => {
+          if (st >= sec.offsetTop - 160) currentId = sec.id;
+        });
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.dataset.section === currentId);
+        });
+      }, { passive: true });
+
+      /* =========================================
+         2. OPTIONAL AVATAR UPLOAD PREVIEW
+         ========================================= */
+      const avatarUpload = document.getElementById('avatarUpload');
+      const avatarPreview = document.getElementById('avatarPreview');
+      if (avatarUpload) {
+        avatarUpload.addEventListener('change', e => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = ev => {
+            avatarPreview.innerHTML = `<img src="${ev.target.result}" alt="Ảnh chân dung Huyền Ngọc" />`;
+            showToast('Đã cập nhật ảnh chân dung xem thử!');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      /* =========================================
+         3. COPY CONTACT CHIPS
+         ========================================= */
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+      }
+
+      document.querySelectorAll('.contact-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.copy;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).catch(() => {});
+          }
+          showToast('Đã sao chép: ' + val);
+        });
+      });
+
+      /* =========================================
+         4. INTERACTIVE PHONE CHANNEL PREVIEW
+         ========================================= */
+      const phoneDevice = document.getElementById('phoneDevice');
+      const phoneTabs = document.querySelectorAll('.phone-tab');
+
+      function renderPhone(channel) {
+        const data = CHANNEL_PREVIEWS[channel];
+        phoneDevice.innerHTML = `
+          <div class="phone-notch"></div>
+          <div class="channel-head">
+            <div class="channel-avatar">VIỆT<br/>NHẬT</div>
+            <div>
+              <div class="channel-name">${data.name}</div>
+              <div class="channel-handle">${data.handle}</div>
+            </div>
+          </div>
+          <div class="channel-stats">
+            ${data.stats.map(s => `
+              <div>
+                <div class="channel-stat-val mono">${s.val}</div>
+                <div class="channel-stat-lbl">${s.lbl}</div>
+              </div>
+            `).join('')}
+          </div>
+          <p class="channel-bio">${data.bio}</p>
+          <div class="channel-mini-grid">
+            ${data.thumbs.map(t => `
+              <div class="channel-thumb">
+                <span>${t.title}</span>
+                <span class="mono" style="color: #f6cfe0;">▶ ${t.views}</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      phoneTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          phoneTabs.forEach(t => {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          renderPhone(tab.dataset.channel);
+        });
+      });
+      renderPhone('tiktok');
+
+      /* =========================================
+         5. REELS & POSTS SHOWCASE + MODAL
+         ========================================= */
+      const reelsGrid = document.getElementById('reelsGrid');
+      const postsGrid = document.getElementById('postsGrid');
+      const tabReels = document.getElementById('tabReels');
+      const tabPosts = document.getElementById('tabPosts');
+      const panelReels = document.getElementById('panelReels');
+      const panelPosts = document.getElementById('panelPosts');
+
+      const detailModal = document.getElementById('detailModal');
+      const modalCloseBtn = document.getElementById('modalCloseBtn');
+      const modalTag = document.getElementById('modalTag');
+      const modalHeading = document.getElementById('modalHeading');
+      const modalBody = document.getElementById('modalBody');
+
+      function openModal(tag, heading, bodyHtml) {
+        modalTag.textContent = tag;
+        modalHeading.textContent = heading;
+        modalBody.innerHTML = bodyHtml;
+        detailModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        detailModal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      detailModal.addEventListener('click', e => {
+        if (e.target === detailModal) closeModal();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && detailModal.classList.contains('open')) closeModal();
+      });
+
+      if (!reelsGrid.children.length) {
+        reelsGrid.innerHTML = REELS_DATA.map((r, i) => `
+          <article class="reel-card ${r.viral ? 'viral' : ''}" style="background: ${r.bg};" data-reel="${i}" tabindex="0" role="button">
+            <button type="button" class="media-edit-btn" data-media-target="reel-${i}">📷 Đổi ảnh</button>
+            <span class="reel-top-badge">${r.viral ? '🔥 Viral Reel' : 'Việt Nhật IPT'}</span>
+            <div class="reel-play-icon" aria-hidden="true">▶</div>
+            <div>
+              <div class="reel-caption">${r.title}</div>
+              <div class="reel-views mono">👁 ${r.views}</div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      reelsGrid.querySelectorAll('.reel-card').forEach(card => {
+        const show = e => {
+          if (document.body.classList.contains('is-editing')) return;
+          const r = REELS_DATA[Number(card.dataset.reel)];
+          const liveTitle = card.querySelector('.reel-caption')?.textContent || r.title;
+          const liveViews = card.querySelector('.reel-views')?.textContent || r.views;
+          openModal(
+            `Ấn phẩm Reel • ${liveViews}`,
+            liveTitle,
+            `<p style="margin-bottom: 12px;">${r.angle}</p>
+             <p style="font-size: 0.86rem; color: var(--ink-muted);"><strong>Vai trò của Huyền:</strong> Lên ý tưởng kịch bản, quay trực tiếp tại xưởng sản xuất Việt Nhật IPT, dựng nhịp nhanh giữ chân người xem và tối ưu đăng đa nền tảng.</p>`
+          );
+        };
+        card.addEventListener('click', show);
+        card.addEventListener('keydown', e => {
+          if (document.body.classList.contains('is-editing')) return;
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); }
+        });
+      });
+
+      if (!postsGrid.children.length) {
+        postsGrid.innerHTML = POSTS_DATA.map((p, i) => `
+          <article class="fb-post-card" data-post="${i}" tabindex="0" role="button">
+            <div>
+              <div class="fb-post-head">
+                <div class="fb-mini-ava">VN</div>
+                <div>
+                  <div style="font-size: 0.78rem; font-weight: 800; line-height: 1.2;">Việt Nhật IPT</div>
+                  <div style="font-size: 0.7rem; color: var(--ink-muted);">${p.date}</div>
+                </div>
+              </div>
+              <div class="fb-post-copy">
+                <div style="font-weight: 800; margin-bottom: 4px;">${p.headline}</div>
+                <div style="color: var(--ink-muted);">${p.excerpt}</div>
+              </div>
+            </div>
+            <div>
+              <div class="fb-post-visual" data-post-visual="${i}" style="background: ${p.visualBg}; color: ${p.visualColor};">
+                <button type="button" class="media-edit-btn" data-media-target="post-${i}">📷 Đổi ảnh</button>
+                <span class="post-visual-text">${p.visualText}</span>
+              </div>
+              <div class="fb-post-foot">
+                <span>${p.stats}</span>
+                <span style="color: var(--brown);">Xem chi tiết →</span>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      postsGrid.querySelectorAll('.fb-post-card').forEach(card => {
+        const show = () => {
+          if (document.body.classList.contains('is-editing')) return;
+          const p = POSTS_DATA[Number(card.dataset.post)];
+          openModal(
+            `Ấn phẩm Post • ${p.date}`,
+            p.headline,
+            `<p style="margin-bottom: 12px;">${p.excerpt}</p>
+             <div style="background: ${p.visualBg}; color: ${p.visualColor}; padding: 14px; border-radius: 12px; font-weight: 800; margin-bottom: 12px;">${p.visualText}</div>
+             <p style="font-size: 0.86rem; color: var(--ink-muted);"><strong>Tương tác ghi nhận:</strong> ${p.stats}</p>`
+          );
+        };
+        card.addEventListener('click', show);
+        card.addEventListener('keydown', e => {
+          if (document.body.classList.contains('is-editing')) return;
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); }
+        });
+      });
+
+      tabReels.addEventListener('click', () => {
+        tabReels.classList.add('active');
+        tabPosts.classList.remove('active');
+        panelReels.style.display = 'block';
+        panelPosts.style.display = 'none';
+      });
+      tabPosts.addEventListener('click', () => {
+        tabPosts.classList.add('active');
+        tabReels.classList.remove('active');
+        panelPosts.style.display = 'block';
+        panelReels.style.display = 'none';
+      });
+
+      /* =========================================
+         6. MINI MARKETING BUDGET PLANNER
+         ========================================= */
+      const budgetSlider = document.getElementById('budgetSlider');
+      const budgetDisplay = document.getElementById('budgetDisplay');
+      const bizPicks = document.querySelectorAll('#bizPicks .channel-pick');
+      const budgetRec = document.getElementById('budgetRecommendation');
+      const applyPlanBtn = document.getElementById('applyPlanBtn');
+      let selectedBiz = 'F&B / Quán nhỏ';
+
+      function updatePlanner() {
+        const b = Number(budgetSlider.value);
+        budgetDisplay.textContent = b + ' triệu VNĐ';
+
+        let split = '';
+        let focus = '';
+        if (selectedBiz === 'F&B / Quán nhỏ') {
+          split = '70% Facebook Ads quanh bán kính 3–5km • 30% TikTok Video món/không gian';
+          focus = 'Tập trung kéo khách ghé quán, tăng tin nhắn đặt bàn & nhận diện khu vực.';
+        } else if (selectedBiz === 'Thời trang') {
+          split = '55% Facebook Ads Tin nhắn/Chuyển đổi • 45% TikTok Video Lookbook/Review';
+          focus = 'Tối ưu hình ảnh bắt mắt, kịch bản video 3 giây đầu giữ chân và tối ưu chi phí ra đơn.';
+        } else {
+          split = '45% Facebook Lead/Tin nhắn • 35% Google Search từ khóa mua sỉ • 20% Video xưởng thực tế';
+          focus = 'Xây dựng uy tín nhà cung cấp và thu hút khách sỉ/đại lý chất lượng cao.';
+        }
+
+        budgetRec.innerHTML = `
+          <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--pink-bright); font-weight: 700; margin-bottom: 6px;">Gợi ý phân bổ cho ${selectedBiz}</div>
+          <div style="font-weight: 700; font-size: 0.94rem; margin-bottom: 6px;">${split}</div>
+          <div style="font-size: 0.84rem; color: rgba(255,255,255,0.8);">${focus}</div>
+        `;
+      }
+
+      budgetSlider.addEventListener('input', updatePlanner);
+      bizPicks.forEach(p => {
+        p.addEventListener('click', () => {
+          bizPicks.forEach(x => x.classList.remove('active'));
+          p.classList.add('active');
+          selectedBiz = p.dataset.biz;
+          updatePlanner();
+        });
+      });
+
+      applyPlanBtn.addEventListener('click', () => {
+        const b = budgetSlider.value;
+        document.getElementById('cMsg').value = `Mình kinh doanh lĩnh vực ${selectedBiz}, ngân sách Ads dự kiến khoảng ${b} triệu/tháng. Muốn trao đổi với Huyền về kế hoạch content & chạy ads.`;
+        document.getElementById('cName').focus();
+        showToast('Đã điền sẵn gợi ý vào form liên hệ!');
+      });
+
+      updatePlanner();
+
+      /* =========================================
+         7. CONTACT FORM
+         ========================================= */
+      const contactForm = document.getElementById('contactForm');
+      const cError = document.getElementById('cError');
+      const cSuccess = document.getElementById('cSuccess');
+      const cSummary = document.getElementById('cSummary');
+      const cReset = document.getElementById('cReset');
+
+      function esc(s) {
+        return s.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+      }
+
+      contactForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('cName').value.trim();
+        const phone = document.getElementById('cPhone').value.trim();
+        const msg = document.getElementById('cMsg').value.trim();
+        if (!name || !phone || !msg) {
+          cError.textContent = 'Vui lòng điền đầy đủ Tên, SĐT/Zalo và nội dung cần hỗ trợ nhé.';
+          cError.style.display = 'block';
+          return;
+        }
+        cError.style.display = 'none';
+        contactForm.style.display = 'none';
+        cSummary.innerHTML = `
+          <div><strong>Người gửi:</strong> ${esc(name)} (${esc(phone)})</div>
+          <div style="margin-top: 4px;"><strong>Nhu cầu:</strong> ${esc(msg)}</div>
+        `;
+        cSuccess.style.display = 'block';
+      });
+
+      cReset.addEventListener('click', () => {
+        contactForm.reset();
+        contactForm.style.display = 'block';
+        cSuccess.style.display = 'none';
+      });
+
+      /* =========================================
+         8. SCROLL REVEAL
+         ========================================= */
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(en => {
+            if (en.isIntersecting) {
+              en.target.classList.add('visible');
+              io.unobserve(en.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        reveals.forEach(el => io.observe(el));
+      } else {
+        reveals.forEach(el => el.classList.add('visible'));
+      }
+
+      /* =========================================
+         9. LIVE INLINE EDITOR (EDIT TEXT, IMAGES, COLORS & EXPORT HTML)
+         ========================================= */
+      const STORAGE_KEY = 'ngocmu_portfolio_draft_v1';
+      const EDITABLE_SELECTORS = [
+        '.hero-year',
+        '.hero-brand-kicker',
+        '.hero-role-box h1',
+        '.portrait-name',
+        '.portrait-sub',
+        '.portrait-badges .mini-pill',
+        '.about-tab-ear',
+        '.about-side-title',
+        '.about-stat-list li span',
+        '.about-copy h2',
+        '.about-copy p',
+        '.contact-chip span:last-child',
+        '.pink-header-pill',
+        '.service-card h3',
+        '.service-card p',
+        '.service-tag-mini',
+        '.service-num',
+        '.services-tagline span',
+        '.project-brand-title',
+        '.project-intro',
+        '.resp-pill',
+        '.resp-list li',
+        '.reel-top-badge',
+        '.reel-caption',
+        '.reel-views',
+        '.reels-summary-bar > div',
+        '.fb-post-copy > div',
+        '.post-visual-text',
+        '.fb-post-foot span:first-child',
+        '.timeline-period',
+        '.timeline-role',
+        '.timeline-desc',
+        '.skills-group h3',
+        '.skill-chip',
+        '.work-step h3',
+        '.work-step p',
+        '.budget-card h3',
+        '.budget-card > p',
+        '.contact-form-inner h3',
+        '.contact-form-inner > p',
+        '.site-footer .container > div'
+      ].join(',');
+
+      const enterEditBtn = document.getElementById('enterEditBtn');
+      if (!enterEditBtn) return;
+      const exitEditBtn = document.getElementById('exitEditBtn');
+      const toggleColorBtn = document.getElementById('toggleColorBtn');
+      const editorColorPop = document.getElementById('editorColorPop');
+      const resetEditsBtn = document.getElementById('resetEditsBtn');
+      const exportHtmlBtn = document.getElementById('exportHtmlBtn');
+      const mediaUploadInput = document.getElementById('mediaUploadInput');
+
+      const pickCream = document.getElementById('pickCream');
+      const pickPink = document.getElementById('pickPink');
+      const pickBrown = document.getElementById('pickBrown');
+      const resetColorsBtn = document.getElementById('resetColorsBtn');
+
+      let activeMediaTarget = null;
+      let savedDraft = {};
+
+      function getEditableElements() {
+        const list = Array.from(document.querySelectorAll(EDITABLE_SELECTORS));
+        list.forEach((el, idx) => {
+          if (!el.dataset.editId) el.dataset.editId = 'ed-' + idx;
+        });
+        return list;
+      }
+
+      function saveDraft() {
+        try {
+          const texts = {};
+          getEditableElements().forEach(el => {
+            texts[el.dataset.editId] = el.innerHTML;
+          });
+          const media = {};
+          document.querySelectorAll('.reel-card').forEach((card, i) => {
+            if (card.dataset.customBg) media['reel-' + i] = card.dataset.customBg;
+          });
+          document.querySelectorAll('.fb-post-visual').forEach((box, i) => {
+            if (box.dataset.customBg) media['post-' + i] = box.dataset.customBg;
+          });
+          const avatarImg = avatarPreview.querySelector('img');
+          if (avatarImg) media.avatar = avatarImg.src;
+
+          const colors = {
+            cream: pickCream.value,
+            pink: pickPink.value,
+            brown: pickBrown.value
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ texts, media, colors }));
+        } catch (err) {
+          // Ignore storage quota errors
+        }
+      }
+
+      function applyColors(cream, pink, brown) {
+        const root = document.documentElement;
+        root.style.setProperty('--cream', cream);
+        root.style.setProperty('--pink', pink);
+        root.style.setProperty('--brown', brown);
+        pickCream.value = cream;
+        pickPink.value = pink;
+        pickBrown.value = brown;
+      }
+
+      function loadDraft() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          savedDraft = JSON.parse(raw);
+          if (savedDraft.texts) {
+            getEditableElements().forEach(el => {
+              if (savedDraft.texts[el.dataset.editId] !== undefined) {
+                el.innerHTML = savedDraft.texts[el.dataset.editId];
+              }
+            });
+          }
+          if (savedDraft.media) {
+            if (savedDraft.media.avatar) {
+              avatarPreview.innerHTML = `<img src="${savedDraft.media.avatar}" alt="Ảnh chân dung Huyền Ngọc" />`;
+            }
+            document.querySelectorAll('.reel-card').forEach((card, i) => {
+              const imgUrl = savedDraft.media['reel-' + i];
+              if (imgUrl) {
+                card.dataset.customBg = imgUrl;
+                card.style.backgroundImage = `linear-gradient(180deg, rgba(20,16,14,0.25) 0%, rgba(20,16,14,0.72) 100%), url("${imgUrl}")`;
+              }
+            });
+            document.querySelectorAll('.fb-post-visual').forEach((box, i) => {
+              const imgUrl = savedDraft.media['post-' + i];
+              if (imgUrl) {
+                box.dataset.customBg = imgUrl;
+                box.style.backgroundImage = `linear-gradient(180deg, rgba(20,16,14,0.18) 0%, rgba(20,16,14,0.68) 100%), url("${imgUrl}")`;
+                box.style.color = '#ffffff';
+              }
+            });
+          }
+          if (savedDraft.colors) {
+            applyColors(savedDraft.colors.cream, savedDraft.colors.pink, savedDraft.colors.brown);
+          }
+        } catch (err) {
+          // Ignore corrupted draft
+        }
+      }
+
+      function setEditMode(enabled) {
+        document.body.classList.toggle('is-editing', enabled);
+        if (!enabled) editorColorPop.classList.remove('open');
+
+        getEditableElements().forEach(el => {
+          el.setAttribute('contenteditable', enabled ? 'true' : 'false');
+          if (!el.dataset.editBound) {
+            el.dataset.editBound = '1';
+            el.addEventListener('input', saveDraft);
+            el.addEventListener('click', e => {
+              if (document.body.classList.contains('is-editing')) {
+                e.stopPropagation();
+              }
+            });
+          }
+        });
+
+        showToast(enabled ? 'Đã bật Chế độ chỉnh sửa — bấm vào chữ hoặc ảnh để sửa!' : 'Đã thoát Chế độ chỉnh sửa (đã lưu nháp).');
+      }
+
+      enterEditBtn.addEventListener('click', () => setEditMode(true));
+      exitEditBtn.addEventListener('click', () => {
+        saveDraft();
+        setEditMode(false);
+      });
+
+      toggleColorBtn.addEventListener('click', () => {
+        editorColorPop.classList.toggle('open');
+      });
+
+      [pickCream, pickPink, pickBrown].forEach(inp => {
+        inp.addEventListener('input', () => {
+          applyColors(pickCream.value, pickPink.value, pickBrown.value);
+          saveDraft();
+        });
+      });
+
+      resetColorsBtn.addEventListener('click', () => {
+        applyColors('#f5efe6', '#e9c7d6', '#4c3326');
+        saveDraft();
+        showToast('Đã khôi phục bảng màu Vintage mặc định.');
+      });
+
+      // Media upload for Reel cards & Post visuals
+      document.addEventListener('click', e => {
+        const btn = e.target.closest('.media-edit-btn');
+        if (!btn) return;
+        e.preventDefault();
+        e.stopPropagation();
+        activeMediaTarget = btn.dataset.mediaTarget;
+        mediaUploadInput.value = '';
+        mediaUploadInput.click();
+      });
+
+      mediaUploadInput.addEventListener('change', e => {
+        const file = e.target.files && e.target.files[0];
+        if (!file || !activeMediaTarget) return;
+        const reader = new FileReader();
+        reader.onload = ev => {
+          const dataUrl = ev.target.result;
+          if (activeMediaTarget.startsWith('reel-')) {
+            const idx = activeMediaTarget.replace('reel-', '');
+            const card = document.querySelector(`.reel-card[data-reel="${idx}"]`);
+            if (card) {
+              card.dataset.customBg = dataUrl;
+              card.style.backgroundImage = `linear-gradient(180deg, rgba(20,16,14,0.25) 0%, rgba(20,16,14,0.72) 100%), url("${dataUrl}")`;
+            }
+          } else if (activeMediaTarget.startsWith('post-')) {
+            const idx = activeMediaTarget.replace('post-', '');
+            const box = document.querySelector(`.fb-post-visual[data-post-visual="${idx}"]`);
+            if (box) {
+              box.dataset.customBg = dataUrl;
+              box.style.backgroundImage = `linear-gradient(180deg, rgba(20,16,14,0.18) 0%, rgba(20,16,14,0.68) 100%), url("${dataUrl}")`;
+              box.style.color = '#ffffff';
+            }
+          }
+          saveDraft();
+          showToast('Đã thay ảnh bìa thành công!');
+        };
+        reader.readAsDataURL(file);
+      });
+
+      // Also save avatar upload into draft
+      avatarUpload.addEventListener('change', () => {
+        setTimeout(saveDraft, 350);
+      });
+
+      resetEditsBtn.addEventListener('click', () => {
+        if (!confirm('Khôi phục toàn bộ chữ, ảnh và màu sắc về bản gốc ban đầu?')) return;
+        localStorage.removeItem(STORAGE_KEY);
+        location.reload();
+      });
+
+      // Export clean, standalone client-ready HTML file
+      exportHtmlBtn.addEventListener('click', () => {
+        saveDraft();
+        const clone = document.documentElement.cloneNode(true);
+        clone.querySelector('body').classList.remove('is-editing');
+        clone.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+        clone.querySelectorAll('[data-editor-ui="true"], .media-edit-btn').forEach(el => el.remove());
+        // Remove the avatar upload label in client export
+        clone.querySelectorAll('label').forEach(lbl => {
+          if (lbl.querySelector('#avatarUpload')) lbl.remove();
+        });
+
+        const htmlContent = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ngoc-mu-portfolio-2026.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Đã tải file ngoc-mu-portfolio-2026.html sạch sẵn sàng gửi khách!');
+      });
+
+      // Restore any saved edits on load
+      loadDraft();
+    })();
+  </script>
+</body>
+</html>
